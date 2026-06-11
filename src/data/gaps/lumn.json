@@ -1,0 +1,49 @@
+{
+  "ticker": "LUMN",
+  "precomputed": true,
+  "generatedAt": "2026-06-10",
+  "method": "Precomputed narrative-gap analysis over the committed FY2020–FY2025 EDGAR panel and the FY2025 10-K MD&A (filed 2026, source: https://www.sec.gov/Archives/edgar/data/18926/000001892626000014/lumn-20251231.htm). Same schema as the live analysis. Quotes are verbatim from the MD&A; all figures come from the deterministic engine, none from a language model.",
+  "gaps": [
+    {
+      "gap_id": "LUMN-G1",
+      "metric_trend": "Gross margin fell 3.3pp YoY in FY2025 (44.7% → 41.4%) and is down ~11pp from 52.5% in FY2020 — six consecutive years of erosion (engine: grossProfit/revenue from 10-K XBRL).",
+      "contradictory_management_claim": {
+        "quote": "cost optimization and pricing discipline",
+        "context": "\"…newer offerings often deliver lower margins especially those involving third-party connectivity necessitating cost optimization and pricing discipline.\" Management frames optimization and discipline as the response, but the margin trajectory has not inflected in any of the six years on file.",
+        "source": "FY2025 10-K, Item 7 MD&A",
+        "date": "2026"
+      },
+      "flag_strength": 5,
+      "pattern_consistent_with": "none",
+      "recommended_diligence_step": "Ask for a quantified bridge from announced cost-optimization savings to reported cost of revenue by year; test whether 'pricing discipline' is visible in like-for-like product pricing or only in mix commentary."
+    },
+    {
+      "gap_id": "LUMN-G2",
+      "metric_trend": "SG&A rose from 24.5% to 28.2% of revenue in FY2025 while revenue fell 6.6% ($12.13B → $11.33B); SG&A ratio is up ~10pp since FY2021 (16.3%).",
+      "contradictory_management_claim": {
+        "quote": "disciplined capital allocation, cost optimization, and strategic investments",
+        "context": "\"We are actively managing these challenges through disciplined capital allocation, cost optimization, and strategic investments in network infrastructure.\" The cost base is growing as a share of a shrinking top line — the opposite of what sustained cost optimization should produce.",
+        "source": "FY2025 10-K, Item 7 MD&A",
+        "date": "2026"
+      },
+      "flag_strength": 6,
+      "pattern_consistent_with": "none",
+      "recommended_diligence_step": "Decompose SG&A growth into one-time transformation costs versus run-rate spend; confirm whether any operating costs are being shifted into capitalized network-buildout buckets rather than removed."
+    },
+    {
+      "gap_id": "LUMN-G3",
+      "metric_trend": "DSO rose 14% YoY in FY2025 (37.0 → 42.3 days) — receivables growing while revenue shrinks — against a growth-framed narrative.",
+      "contradictory_management_claim": {
+        "quote": "build the backbone of the AI economy",
+        "context": "\"Our strategy focuses on growing and transforming our network and business to deliver next-generation solutions that meet these needs and build the backbone of the AI economy.\" Collections are slowing at the same time the narrative emphasizes demand strength.",
+        "source": "FY2025 10-K, Item 7 MD&A",
+        "date": "2026"
+      },
+      "flag_strength": 4,
+      "pattern_consistent_with": "receivables_quality_deterioration",
+      "recommended_diligence_step": "Request receivables aging and any factoring/securitization disclosure; check whether large multi-year IRU or PCF contracts are recognized ahead of billing (contract assets vs trade receivables split)."
+    }
+  ],
+  "composite_screen_score": 5,
+  "composite_note": "This is a screen, not a verdict. Lumen reads as structural decline rather than accounting games: the M-Score is comfortably clean (−3.36 vs −1.78 threshold) and earnings sit far below operating cash flow, the opposite of a manipulation profile. The red flags are solvency-shaped — a deep-distress Z-Score (−0.28), negative book equity, six straight years of margin erosion, and rising DSO — paired with an MD&A that leans on transformation and AI-backbone language. Investigate further only if your thesis depends on the cost-transformation actually landing: ask for the savings-to-P&L bridge and the receivables aging. Otherwise this screens as a leverage-and-decline story, not a fraud-pattern story. All of the above are hypotheses requiring confirmation, not findings."
+}

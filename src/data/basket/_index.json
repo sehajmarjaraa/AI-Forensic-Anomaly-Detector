@@ -1,0 +1,87 @@
+[
+  {
+    "ticker": "AAPL",
+    "name": "Apple Inc.",
+    "sic": "3571"
+  },
+  {
+    "ticker": "INTC",
+    "name": "INTEL CORP",
+    "sic": "3674"
+  },
+  {
+    "ticker": "F",
+    "name": "FORD MOTOR CO",
+    "sic": "3711"
+  },
+  {
+    "ticker": "BA",
+    "name": "BOEING CO",
+    "sic": "3721"
+  },
+  {
+    "ticker": "GME",
+    "name": "GameStop Corp.",
+    "sic": "5734"
+  },
+  {
+    "ticker": "AMC",
+    "name": "AMC ENTERTAINMENT HOLDINGS, INC.",
+    "sic": "7830"
+  },
+  {
+    "ticker": "NKE",
+    "name": "NIKE, Inc.",
+    "sic": "3021"
+  },
+  {
+    "ticker": "M",
+    "name": "Macy's, Inc.",
+    "sic": "5311"
+  },
+  {
+    "ticker": "KO",
+    "name": "COCA COLA CO",
+    "sic": "2080"
+  },
+  {
+    "ticker": "NFLX",
+    "name": "NETFLIX INC",
+    "sic": "7841"
+  },
+  {
+    "ticker": "UBER",
+    "name": "Uber Technologies, Inc",
+    "sic": "7389"
+  },
+  {
+    "ticker": "PFE",
+    "name": "PFIZER INC",
+    "sic": "2834"
+  },
+  {
+    "ticker": "XOM",
+    "name": "EXXON MOBIL CORP",
+    "sic": "2911"
+  },
+  {
+    "ticker": "T",
+    "name": "AT&T INC.",
+    "sic": "4813"
+  },
+  {
+    "ticker": "DIS",
+    "name": "Walt Disney Co",
+    "sic": "7990"
+  },
+  {
+    "ticker": "KSS",
+    "name": "KOHLS Corp",
+    "sic": "5311"
+  },
+  {
+    "ticker": "JPM",
+    "name": "JPMORGAN CHASE & CO",
+    "sic": "6021"
+  }
+]

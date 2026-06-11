@@ -1,0 +1,62 @@
+{
+  "ticker": "TUP",
+  "precomputed": true,
+  "generatedAt": "2026-06-10",
+  "method": "Precomputed narrative-gap analysis over the committed FY2017–FY2022 EDGAR panel and MD&A text from the FY2018, FY2019, FY2020 and FY2022 10-Ks. This is the historical true-positive case: on 2023-03-16 Tupperware filed an 8-K reporting Item 4.02 non-reliance on previously issued financial statements (accession 0001008654-23-000022), and the late FY2022 10-K restated FY2020–FY2021. Quotes are verbatim from the filings; all figures come from the deterministic engine.",
+  "gaps": [
+    {
+      "gap_id": "TUP-G1",
+      "metric_trend": "Days inventory outstanding climbed from 128.6 to 169.0 days between FY2017 and FY2022 (+31%) while net sales fell 42% ($2.26B → $1.30B) — inventory was not flexing down with demand.",
+      "contradictory_management_claim": {
+        "quote": "revenue stabilization starting in 2022 and positive revenue growth starting in 2023",
+        "context": "The FY2019 10-K's plan assumed \"…growth rates ranging from negative eight percent to positive four percent, with revenue stabilization starting in 2022 and positive revenue growth starting in 2023…\". FY2022 revenue instead fell 19% and the average active sales force declined 18%.",
+        "source": "FY2019 10-K, Item 7 MD&A",
+        "date": "2020-02"
+      },
+      "flag_strength": 7,
+      "pattern_consistent_with": "inventory_obsolescence_hiding",
+      "recommended_diligence_step": "Roll forward the inventory obsolescence reserve by year against unit volumes and sales-force counts; test whether write-downs lagged the demand decline that management's own sales-force metrics showed."
+    },
+    {
+      "gap_id": "TUP-G2",
+      "metric_trend": "SG&A rose from 51.2% to 56.4% of revenue between FY2018 and FY2022 while revenue fell every single year — announced savings never reached the ratio.",
+      "contradictory_management_claim": {
+        "quote": "generate about $50 million in annualized savings",
+        "context": "\"Once fully implemented, the transformation projects are expected to enable annual local currency sales growth and to generate about $50 million in annualized savings.\" Neither the sales growth nor a visible savings inflection materialized in the reported ratios.",
+        "source": "FY2018 10-K, Item 7 MD&A",
+        "date": "2019-02"
+      },
+      "flag_strength": 5,
+      "pattern_consistent_with": "none",
+      "recommended_diligence_step": "Bridge the announced 2017 and 2019 program savings to reported SG&A by year; quantify how much was offset by re-investment versus simply never realized."
+    },
+    {
+      "gap_id": "TUP-G3",
+      "metric_trend": "Earnings quality was erratic across the panel: cash conversion swung from −0.8× to 7.0× and back to 0.1×, and FY2020's MD&A itself discloses a $30.5M write-off of previously capitalized software implementation costs.",
+      "contradictory_management_claim": {
+        "quote": "write-off of capitalized software implementation costs",
+        "context": "\"…the Company incurred a $30.5 million write-off of capitalized software implementation costs related to the front and back office standardization project…\" — costs previously held on the balance sheet were ultimately expensed in one charge.",
+        "source": "FY2020 10-K, Item 7 MD&A",
+        "date": "2021-03"
+      },
+      "flag_strength": 8,
+      "pattern_consistent_with": "capitalized_expenses",
+      "recommended_diligence_step": "Review the capitalization policy for software and project costs across FY2017–FY2021 and reconcile against the restatement adjustments in Note 22 of the late FY2022 10-K."
+    },
+    {
+      "gap_id": "TUP-G4",
+      "metric_trend": "Adjudicated outcome on the public record: 8-K Item 4.02 non-reliance filed 2023-03-16; the late FY2022 10-K states FY2020–FY2021 statements were restated.",
+      "contradictory_management_claim": {
+        "quote": "restated to correct prior period misstatements",
+        "context": "\"The Consolidated Financial Statements for the years ended December 25, 2021 and December 26, 2020 have been restated to correct prior period misstatements.\" This is the company's own language — the screen's elevated working-capital and capitalization signals preceded a real restatement.",
+        "source": "FY2022 10-K (filed late, 2023-10), Item 7 MD&A",
+        "date": "2023-10"
+      },
+      "flag_strength": 10,
+      "pattern_consistent_with": "none",
+      "recommended_diligence_step": "Read Note 22 (Restated Previously Issued 2021 and 2020 Financial Statements) and the Item 4.02 8-K to map which specific accounts were misstated, then back-test which screen metrics would have caught each."
+    }
+  ],
+  "composite_screen_score": 8,
+  "composite_note": "This is a screen, not a verdict — but here the record already ruled: Tupperware filed an Item 4.02 non-reliance 8-K in March 2023 and restated FY2020–FY2021. What the panel showed before that: inventory days up 31% into a 42% revenue decline, SG&A ratio rising against every announced savings program, a disclosed write-off of previously capitalized software costs, and a Z′ stuck in the grey zone. The case is included as a true positive: the quantitative screen plus the gap between turnaround language and reported ratios flagged exactly the diligence questions the restatement later answered. For any live name showing this combination, the next step is the inventory reserve roll-forward and the capitalization policy review — as hypotheses, not accusations."
+}
